@@ -1,5 +1,5 @@
 #                                                  Project
-##Project Name: Music Band## 
+##Project Name: Music Band
 **Project Members:**
 Nitin Bhandari(4)
 Nickson Sigei(3)
