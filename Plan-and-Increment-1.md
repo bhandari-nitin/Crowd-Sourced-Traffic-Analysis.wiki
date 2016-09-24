@@ -42,9 +42,11 @@ Mohammed Belhadj Larbi(3)
 **Implementation status report** 
 
 **Work completed:** 
+
 **• Description**
 
-	Class Diagram, Sequence Diagram 
+	Class Diagram, 
+        Sequence Diagram,
 	Wireframes
 
 **Work to be completed**
