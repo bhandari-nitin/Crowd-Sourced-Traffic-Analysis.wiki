@@ -12,9 +12,9 @@ Mohammed Belhadj Larbi(3)
 
 The android application "Music Band" has been divided in three phases for our team members to work upon. These are:
 
-a) Connecting Wi-Fi Direct connection between devices that will work together to achieve the purpose of the app.
-b) Creating UI and including the functionality of the different instruments in the app with their corresponding sounds.
-c) Transmitting the data over the wi-fi connect module between same apps on different phones.
+a) Connecting Wi-Fi Direct connection between devices that will work together to achieve the purpose of the app
+b) Creating UI and including the functionality of the different instruments in the app with their corresponding sounds
+c) Transmitting the data over the wi-fi connect module between same apps on different phones
 
 The third module connects the module 1 and module2.
 _________________
@@ -73,7 +73,34 @@ _____________________
 
 Module 1:
 
-A basic app has been created which 
+A basic app has been created which shows the devices connected to the app.
+
+**Contributions**
+
+Till now work is being done on module 1 and 
+research work is being done on rest of the two modules.
+
+**Work to be completed**
+
+Module 1 has progressed so far to reach its completion but yet Wi-Fi peer-to-peer (P2P) APIs needs to be implemented.
+Module 2 and 3 are going to start soon.
+
+2) Issues/Concerns
+
+Struggling to implement API's in module 1.
+
+3) Burndown Chart
+
+![](https://github.com/nsb007/ASE_Project/blob/master/Documentation/burn.png)
+
+________________________
+
+**Bibliography**
+
+(a) https://developer.android.com/reference/android/net/wifi/p2p/WifiP2pManager.html
+(b) https://developer.android.com/training/connect-devices-wirelessly/wifi-direct.html
+(c) https://developer.android.com/reference/android/net/wifi/p2p/package-summary.html
+(d) https://www.Tutorialpoints.com
 
 
 
