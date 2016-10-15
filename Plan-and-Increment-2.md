@@ -97,10 +97,10 @@ ________________________
 
 **Bibliography**
 
-(a) https://developer.android.com/reference/android/net/wifi/p2p/WifiP2pManager.html
-(b) https://developer.android.com/training/connect-devices-wirelessly/wifi-direct.html
-(c) https://developer.android.com/reference/android/net/wifi/p2p/package-summary.html
-(d) https://www.Tutorialpoints.com
+(a) __https://developer.android.com/reference/android/net/wifi/p2p/WifiP2pManager.html__
+(b) __https://developer.android.com/training/connect-devices-wirelessly/wifi-direct.html__
+(c) __https://developer.android.com/reference/android/net/wifi/p2p/package-summary.html__
+(d) __https://www.Tutorialpoints.com__
 
 
 
