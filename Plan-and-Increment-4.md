@@ -25,8 +25,8 @@ _________________
 
 The objectives for the fourth increment were:</Br>
 
-       a) Using Wi-Fi Direct to connect devices and transfer files.</Br>
-       b) Work on how to transfer the audio files on click of a button</Br>
+       a) Using Wi-Fi Direct to connect devices and transfer files.
+       b) Work on how to transfer the audio files on click of a button
        
 _____________
 
@@ -74,11 +74,6 @@ ___________________________
 
 **Deployment**
 
-Module 1:</Br>
-
-
-Module 2: </Br>
-
 ![](https://github.com/nsb007/ASE_Project/blob/c83720baa329fa76d5b520c2da0c40bd120462a2/Documentation/MusicBand%20Login.png)
 
 ![](https://github.com/nsb007/ASE_Project/blob/c83720baa329fa76d5b520c2da0c40bd120462a2/Documentation/MusicBand%20Registration.png)
@@ -101,9 +96,10 @@ Successfully established Wi-Fi Direct connection between phones and file is tran
 **Contributions**
 
 Module 1 is set to transfer the mp3 files and we are working on how to transfer the audio files over Wi-Fi Direct.
-Contribution by Nitin Bhandari(50%)
-Contribution by Nickson(25%)
-Contribution by Mohammed(25%)
+
+Contribution by Nitin Bhandari(50%)</Br>
+Contribution by Nickson(25%)</Br>
+Contribution by Mohammed(25%)</Br>
 
 **Work to be completed**
 
@@ -123,9 +119,9 @@ _____________________
 
 **Project Contribution**
 
-Contribution by Nitin :50%
-Contribution by Nick :25%
-Contribution by Mohammed :25%
+</Br>Contribution by Nitin :50%</Br>
+</Br>Contribution by Nick :25%</Br>
+</Br>Contribution by Mohammed :25%</Br>
 _____________________
 
 
