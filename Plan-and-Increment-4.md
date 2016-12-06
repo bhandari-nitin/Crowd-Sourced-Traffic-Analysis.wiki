@@ -25,11 +25,10 @@ _________________
 
 The objectives for the fourth increment were:</Br>
 
-       a) Using Wi-Fi Direct to connect devices.</Br>
-       b) Create UI and add at least one instrument in the app.</Br>
-       c) To make a simple module that transmits any form of data.</Br>
-
-_______________
+       a) Using Wi-Fi Direct to connect devices and transfer files.</Br>
+       b) Work on how to transfer the audio files on click of a button</Br>
+       
+_____________
 
 **Features** 
 
@@ -47,7 +46,19 @@ ___________________
 
 **Wireframe and Mockups**
 
+![](https://github.com/nsb007/ASE_Project/blob/master/Documentation/I4/Screenshot%202016-12-05%2023.44.56.png)
+
+![](https://github.com/nsb007/ASE_Project/blob/master/Documentation/I4/Screenshot%202016-12-05%2023.53.22.png)
+
 **Architecture diagram/Sequence diagram/Class diagram/Activity diagram**
+
+Class Diagram
+
+![](https://github.com/nsb007/ASE_Project/blob/master/Documentation/I4/Screenshot%202016-12-05%2023.44.38.png)
+
+Basic File Transfer Architecture
+
+![](https://github.com/nsb007/ASE_Project/blob/master/Documentation/I4/Screenshot%202016-12-05%2023.50.32.png)
 
 **Write User Stories /Use Case/Service description**
 
@@ -120,7 +131,7 @@ _____________________
 
 **Project Video**
 
-
+Yotube Link:
 ________________________
 
 
